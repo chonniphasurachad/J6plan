@@ -1,0 +1,6 @@
+{
+  "name": "JAECOO 6 EV Trip & Charge Planner",
+  "description": "วางแผนการเดินทาง คำนวณพลังงานแบตเตอรี่ เวลาชาร์จ AC และบันทึกประวัติค่าใช้จ่ายการชาร์จไฟสำหรับ JAECOO 6 EV 2WD Max",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
